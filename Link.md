@@ -4,6 +4,7 @@
 redis kill  http://www.jb51.net/os/RedHat/9467.html
 
 git常用命令   http://www.cnblogs.com/cspku/articles/Git_cmds.html
+Git 常用命令速查表 http://www.jb51.net/article/55442.htm
 
 
 inline-table 和 inline-block 的区别 http://blog.csdn.net/yenange/article/details/7520789
