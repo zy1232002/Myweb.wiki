@@ -11,3 +11,5 @@ Git 常用命令速查表 http://www.jb51.net/article/55442.htm
 inline-table 和 inline-block 的区别 http://blog.csdn.net/yenange/article/details/7520789
 
 ubuntu安装adobe reader  http://www.linuxidc.com/Linux/2014-04/100845.htm
+
+蒸鱼的七个秘密八种做法  http://blog.163.com/evan__zhang@yeah/blog/static/12103275720124200625762/
