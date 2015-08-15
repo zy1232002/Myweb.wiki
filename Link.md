@@ -15,3 +15,5 @@ ubuntu安装adobe reader  http://www.linuxidc.com/Linux/2014-04/100845.htm
 蒸鱼的七个秘密八种做法  http://blog.163.com/evan__zhang@yeah/blog/static/12103275720124200625762/
 
 git stash的用法  http://www.cppblog.com/deercoder/archive/2011/11/13/160007.aspx
+
+七夕礼物　　http://www.kadang.com/tag/199.html?ref_wbt=4.2-1-48-14.3.543.1&ref_refer=%2F
