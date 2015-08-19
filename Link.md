@@ -21,3 +21,5 @@ git stash的用法  http://www.cppblog.com/deercoder/archive/2011/11/13/160007.a
 css字体中英文对照表 http://www.weste.net/2013/2-20/89142.html
 
 git显示 https://github.com/robbyrussell/oh-my-zsh
+
+git 书籍资料  http://iissnan.com/progit/html/zh/ch2_0.html
