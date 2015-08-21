@@ -23,3 +23,5 @@ css字体中英文对照表 http://www.weste.net/2013/2-20/89142.html
 git显示 https://github.com/robbyrussell/oh-my-zsh
 
 git 书籍资料  http://iissnan.com/progit/html/zh/ch2_0.html
+
+小妹淘宝店铺  https://shop129014193.taobao.com/
