@@ -38,4 +38,7 @@ git 书籍资料  http://iissnan.com/progit/html/zh/ch2_0.html
 
 网页  http://dev.modern.ie/testdrive/
 
-https://github.com/amfe/article/issues/10
+https://github.com/amfe/article/issues/
+
+
+ 　http://blog.xdreamlab.com/
