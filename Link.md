@@ -44,3 +44,5 @@ https://github.com/amfe/article/issues/
  　http://blog.xdreamlab.com/
 
 前段基础篇 https://github.com/fouber/blog/issues/10?plg_nld=1&plg_uin=1&plg_auth=1&plg_nld=1&plg_usr=1&plg_vkey=1&plg_dev=1
+
+javascript MVC : https://alexatnet.com/articles/model-view-controller-mvc-javascript
