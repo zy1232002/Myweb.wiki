@@ -50,3 +50,4 @@ javascript MVC : https://alexatnet.com/articles/model-view-controller-mvc-javasc
 css  http://yisibl.github.io/share/css-post-processor.html#/
 
 前端资源网 http://www.aseoe.com/
+非常全的jQuery常用技巧总结 http://www.cnblogs.com/sunshine_mly/archive/2012/02/13/2348903.html
