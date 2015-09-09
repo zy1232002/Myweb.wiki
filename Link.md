@@ -53,3 +53,5 @@ css  http://yisibl.github.io/share/css-post-processor.html#/
 非常全的jQuery常用技巧总结 http://www.cnblogs.com/sunshine_mly/archive/2012/02/13/2348903.html
 
 手机站模版 http://www.chuge8.com/html/shoujianli/
+
+读书（网页开发）http://book.51cto.com/col/1226/
