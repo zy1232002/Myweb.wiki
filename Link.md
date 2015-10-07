@@ -55,3 +55,7 @@ css  http://yisibl.github.io/share/css-post-processor.html#/
 手机站模版 http://www.chuge8.com/html/shoujianli/
 
 读书（网页开发）http://book.51cto.com/col/1226/
+
+Ueditor-thinkphp   https://github.com/Nintendov/Ueditor-thinkphp
+
+ php无限级分类实现评论及回复 http://blog.csdn.net/jo_andy/article/details/45790425
