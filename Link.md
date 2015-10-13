@@ -59,3 +59,5 @@ css  http://yisibl.github.io/share/css-post-processor.html#/
 Ueditor-thinkphp   https://github.com/Nintendov/Ueditor-thinkphp
 
  php无限级分类实现评论及回复 http://blog.csdn.net/jo_andy/article/details/45790425
+
+git@github.com:quentinyang/map.git
