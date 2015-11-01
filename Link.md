@@ -16,15 +16,11 @@ ubuntu安装adobe reader  http://www.linuxidc.com/Linux/2014-04/100845.htm
 
 git stash的用法  http://www.cppblog.com/deercoder/archive/2011/11/13/160007.aspx
 
-七夕礼物　　http://www.kadang.com/tag/199.html?ref_wbt=4.2-1-48-14.3.543.1&ref_refer=%2F
-
 css字体中英文对照表 http://www.weste.net/2013/2-20/89142.html
 
 git显示 https://github.com/robbyrussell/oh-my-zsh
 
 git 书籍资料  http://iissnan.com/progit/html/zh/ch2_0.html
-
-小妹淘宝店铺  https://shop129014193.taobao.com/
 
 养生文章  http://www.cndzys.com/yinshi/yaoshan/205654.html
 
