@@ -61,3 +61,5 @@ Ueditor-thinkphp   https://github.com/Nintendov/Ueditor-thinkphp
  php无限级分类实现评论及回复 http://blog.csdn.net/jo_andy/article/details/45790425
 
 git@github.com:quentinyang/map.git
+
+图片裁剪插件  https://github.com/drduan/shearphoto
