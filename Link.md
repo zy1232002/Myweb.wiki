@@ -61,3 +61,5 @@ git@github.com:quentinyang/map.git
 图片裁剪插件 
     http://code.ciaoca.com/jquery/jcrop/
     http://code.ciaoca.com/jquery/jcrop/demo/crop.php
+
+柯南：http://s.kujian.com/plus/search.php?kwtype=0&searchtype=title&keyword=%BF%C2%C4%CF
