@@ -58,5 +58,6 @@ Ueditor-thinkphp   https://github.com/Nintendov/Ueditor-thinkphp
 
 git@github.com:quentinyang/map.git
 
-图片裁剪插件  https://github.com/drduan/shearphoto
-http://www.xiariboke.com/article/1103.html
+图片裁剪插件 
+    http://code.ciaoca.com/jquery/jcrop/
+    http://code.ciaoca.com/jquery/jcrop/demo/crop.php
